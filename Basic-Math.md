@@ -10,8 +10,8 @@ Math Resources
 * https://www.youtube.com/playlist?list=PLHXZ9OQGMqxc4ySKTIW19TLrT91Ik9M4n
 
 > Multi Variable Calculus
-* 1. https://www.youtube.com/playlist?list=PL4C4C8A7D06566F38
-* 1. https://www.youtube.com/playlist?list=PLHXZ9OQGMqxc_CvEy7xBKRQr6I214QJcd
+* https://www.youtube.com/playlist?list=PL4C4C8A7D06566F38
+* https://www.youtube.com/playlist?list=PLHXZ9OQGMqxc_CvEy7xBKRQr6I214QJcd
 
 > Vector Calculus
 > https://www.youtube.com/playlist?list=PLHXZ9OQGMqxfW0GMqeUE1bLKaYor6kbHa
