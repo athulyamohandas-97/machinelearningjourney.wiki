@@ -1,0 +1,1 @@
+Check pages on the right for resources
